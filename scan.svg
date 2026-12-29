@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 560">
+<defs>
+<linearGradient id="g" x2=".85" y2="1"><stop stop-color="#156151"/><stop offset="1" stop-color="#073d35"/></linearGradient>
+<linearGradient id="light" x2="0" y2="1"><stop stop-color="#56f79c" stop-opacity="0"/><stop offset="1" stop-color="#56f79c" stop-opacity=".52"/></linearGradient>
+<pattern id="d" width="18" height="18" patternUnits="userSpaceOnUse"><circle r="1.4" cx="3" cy="3" fill="#5db49a" opacity=".6"/></pattern>
+<filter id="shadow" x="-50%" y="-50%" width="220%" height="230%"><feDropShadow dx="0" dy="18" stdDeviation="15" flood-color="#0d4536" flood-opacity=".22"/></filter>
+<filter id="glow"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<circle cx="304" cy="275" r="249" fill="#d7f4e4"/><circle cx="304" cy="275" r="249" fill="url(#d)"/>
+<g filter="url(#shadow)"><rect x="131" y="81" rx="20" width="321" height="401" fill="#99e0b9" transform="rotate(-17 290 280)"/><rect x="139" y="77" rx="18" width="322" height="404" fill="url(#g)" transform="rotate(-8 300 280)"/></g>
+<g transform="rotate(9 300 280)" filter="url(#shadow)">
+<path fill="#fff" d="M165 61h220l68 68v330q0 14-14 14H165q-14 0-14-14V75q0-14 14-14"/>
+<path fill="#daebe6" d="M385 61v55q0 13 13 13h55"/>
+<g fill="#133e36" font-family="Arial,sans-serif"><text x="180" y="118" font-weight="bold" font-size="29" letter-spacing="-1">Invoice</text><text x="181" y="144" font-size="12" letter-spacing="2">NO.  00248</text>
+<path stroke="#bfd5cf" stroke-width="7" d="M181 175h114m-114 17h83m80-17h79m-64 17h64"/>
+<rect x="181" y="223" width="242" height="29" rx="4" fill="#eaf4ee"/><text x="190" y="242" font-size="11" font-weight="bold">DESCRIPTION</text><text x="363" y="242" font-size="11" font-weight="bold">TOTAL</text>
+<path stroke="#9fbbb1" stroke-width="7" d="M182 275h134m-134 27h102m-102 27h126M384 275h39m-39 27h39m-39 27h39"/>
+<path stroke="#c1d3cd" stroke-width="2" d="M181 356h242"/><path stroke="#153e34" stroke-width="9" d="M317 379h106"/>
+<path d="M185 430q44-58 23-13t14-1q-4 19 20 1t10 10l40-7" fill="none" stroke="#168264" stroke-width="3"/>
+</g></g>
+<path stroke="#19815f" stroke-width="5" stroke-linecap="round" fill="none" d="M82 178v-40q0-9 9-9h35m355 0h35q9 0 9 9v40M82 391v40q0 9 9 9h35m355 0h35q9 0 9-9v-40"/>
+<path fill="url(#light)" d="M83 181h442v110H83z"/><path stroke="#06ed77" stroke-width="12" filter="url(#glow)" d="M62 291H546"/><path stroke="#0bce70" stroke-width="4" d="M62 291H546"/>
+<g transform="rotate(-7 441 410)" filter="url(#shadow)"><rect x="377" y="375" width="128" height="71" rx="16" fill="#103b35"/><text x="441" y="424" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle" font-size="38" fill="#a2f5bd">PDF</text></g></svg>
